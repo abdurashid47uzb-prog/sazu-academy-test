@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sazu Academy | Test va AI Speaking platformasi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="icon" href="./images/images.jpg">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo" data-home><img src="./images/images.jpg
+    " alt="Sazu Academy" height="56"></a>
+  <nav class="nav">
+    <a href="#about" data-home>Akademiya</a>
+    <a href="#levels" data-home>Darajalar</a>
+    <a href="#selection" data-home>Test</a>
+    <a href="#faq" data-home>Savollar</a>
+    <a href="#contact" data-home>Aloqa</a>
+  </nav>
+  <div class="header-right">
+    <select id="language" aria-label="Til"><option value="uz">O‘zbekcha</option><option value="ru">Русский</option><option value="en">English</option></select>
+  </div>
+</header>
+
+<main id="site">
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="pill"><i></i> Bepul darajani aniqlash testi</p>
+      <h1 data-i="h1">Ingliz tili darajangizni 15 daqiqada aniqlang</h1>
+      <p class="lead" data-i="hd">Placement test, IELTS mini-test va AI yordamida Speaking tekshiruvi. Natijangiz bo‘yicha Sazu Academy mutaxassislari sizga mos guruhni tavsiya qiladi.</p>
+      <div class="cta">
+        <a href="#selection" class="main-btn" id="exploreBtn" data-i="go">Testni boshlash</a>
+        <a href="#levels" class="ghost-btn">Darajalar bilan tanishish</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>128+</strong><small>English savollar bazasi</small></div>
+        <div><strong>5</strong><small>Daraja: A1 dan IELTS gacha</small></div>
+        <div><strong>AI</strong><small>Speaking tekshiruvi</small></div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1100&q=85" alt="Sazu Academy o‘quvchilari" onerror="this.remove()">
+      <div class="floating-card"><span class="online-dot"></span><div><b>Speaking AI</b><small>Gapiring, tahlil oling</small></div></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-img"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=85" alt="Guruhda o‘qish" onerror="this.remove()"></div>
+    <div>
+      <span class="eyebrow">Sazu Academy haqida</span>
+      <h2>Til va IT ta’limi bir joyda</h2>
+      <p>Sazu Academy Toshkentdagi o‘quv markaz bo‘lib, ingliz tili va IT yo‘nalishlarida amaliy ta’lim beradi. Bu platforma o‘quvchi qaysi darajada ekanini oldindan bilib, to‘g‘ri guruhga kelishi uchun yaratilgan.</p>
+      <ul class="ticks">
+        <li>Daraja bo‘yicha adaptiv placement test</li>
+        <li>Har bir javob uchun tushuntirishli tahlil</li>
+        <li>Speaking bo‘yicha AI tahlil: ravonlik, lug‘at, grammatika</li>
+        <li>Natijadan keyin o‘qituvchi bilan bepul maslahat</li>
+      </ul>
+      <a class="academy-link" href="https://yandex.uz/maps/org/sazu_academy/237930349825/" target="_blank" rel="noopener">Yandex xaritada ko‘rish ↗</a>
+    </div>
+  </section>
+
+  <section class="levels" id="levels">
+    <div class="section-title"><span class="eyebrow">Ingliz tili yo‘li</span><h2>Darajangiz qaysi?</h2><p>Har bir bosqichda test va Speaking vazifalari darajaga moslab beriladi.</p></div>
+    <div class="level-grid">
+      <article><b>A1</b><h3>Beginner</h3><p>Salomlashish, o‘zi haqida gapirish, oddiy so‘zlar.</p></article>
+      <article><b>A2</b><h3>Elementary</h3><p>Kundalik suhbat, o‘tgan zamon, oddiy savol-javob.</p></article>
+      <article><b>B1</b><h3>Pre-Intermediate</h3><p>Fikr bildirish, tajriba haqida gapirish, shartli gaplar.</p></article>
+      <article><b>B2</b><h3>Intermediate</h3><p>Erkin muloqot, murakkab grammatika, munozara.</p></article>
+      <article class="hl"><b>IELTS</b><h3>IELTS mini-test</h3><p>Speaking Part 1, 2, 3 formatidagi vazifalar va taxminiy band.</p></article>
+    </div>
+  </section>
+
+  <section class="selection" id="selection">
+    <div class="section-title"><span class="eyebrow">Testni tanlang</span><h2 data-i="ch">Qaysi yo‘nalishda sinaysiz?</h2><p>Ism-familiyangizni kiriting va yo‘nalishni tanlang.</p></div>
+    <div class="student-info">
+      <input type="text" id="studentName" placeholder="Ism-familiyangiz" autocomplete="name">
+      <input type="tel" id="studentPhone" placeholder="Telefon raqamingiz (ixtiyoriy)" autocomplete="tel">
+    </div>
+    <div class="direction-grid">
+      <button class="direction-card active" data-track="english"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=85" alt="" onerror="this.remove()"><span class="card-label">Ingliz tili</span><h3>English Test</h3><p>Grammar va Vocabulary, darajaga mos savollar.</p></button>
+      <button class="direction-card" data-track="speaking"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=85" alt="" onerror="this.remove()"><span class="card-label">Ingliz tili + AI</span><h3>AI Speaking</h3><p>Mikrofonda gapiring, AI ravonlik va lug‘atni baholaydi.</p></button>
+      <button class="direction-card" data-track="it"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=85" alt="" onerror="this.remove()"><span class="card-label">Texnologiya</span><h3>IT Basics</h3><p>Kompyuter, internet va raqamli savodxonlik.</p></button>
+      <button class="direction-card" data-track="frontend"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=85" alt="" onerror="this.remove()"><span class="card-label">Dasturlash</span><h3>Frontend</h3><p>HTML, CSS, JavaScript asoslari.</p></button>
+      <button class="direction-card" data-track="backend"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=85" alt="" onerror="this.remove()"><span class="card-label">Dasturlash</span><h3>Backend</h3><p>Server, API, database mantiqi.</p></button>
+    </div>
+    <div class="level-box" id="englishLevels">
+      <div><b data-i="lvl">Ingliz tili darajasini tanlang</b><small>Bilmasangiz, “Darajamni aniqlab bering” ni tanlang (Speaking uchun B1 olinadi).</small></div>
+      <select id="englishLevel">
+        <option value="placement">Darajamni aniqlab bering</option>
+        <option value="beginner">Beginner (A1)</option>
+        <option value="elementary">Elementary (A2)</option>
+        <option value="preintermediate">Pre-Intermediate (B1)</option>
+        <option value="intermediate">Intermediate (B2)</option>
+        <option value="ielts">IELTS mini-test</option>
+      </select>
+    </div>
+    <p id="errorMessage"></p>
+    <button class="main-btn start-btn" id="startTest" data-i="st">Testni boshlash</button>
+  </section>
+
+  <section class="reviews">
+    <div class="section-title"><span class="eyebrow">Nima uchun bu test</span><h2>Aniq natija, aniq reja</h2></div>
+    <div class="rev-grid">
+      <div><h3>Darajaga mos</h3><p>Placement test A1 dan B2 gacha 5 tadan savol beradi va har bosqichdagi natijangizga qarab darajani aniqlaydi.</p></div>
+      <div><h3>Speaking tahlili</h3><p>Javobingiz matnga aylantiriladi va so‘z boyligi, bog‘lovchilar, tezlik va uzunlik bo‘yicha baholanadi.</p></div>
+      <div><h3>Keyingi qadam</h3><p>Natijani o‘qituvchiga ko‘rsating, sizga mos guruh va dars jadvali taklif qilinadi.</p></div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="section-title"><span class="eyebrow">Ko‘p so‘raladigan savollar</span><h2>Savollaringizga javob</h2></div>
+    <div class="faq-list">
+      <details><summary>Test necha daqiqa davom etadi?</summary><p>English va IT testlari taxminan 10–15 daqiqa. Speaking javobi 1–2 daqiqa.</p></details>
+      <details><summary>Natija rasmiy sertifikatmi?</summary><p>Yo‘q. Bu yo‘naltiruvchi baho bo‘lib, rasmiy IELTS yoki CEFR sertifikati o‘rnini bosmaydi.</p></details>
+      <details><summary>Speaking uchun qaysi brauzer kerak?</summary><p>Mikrofonni to‘g‘ridan-to‘g‘ri yozib olish uchun Google Chrome yoki Edge tavsiya etiladi. Boshqa brauzerlarda javobingizni matn ko‘rinishida yozishingiz mumkin.</p></details>
+      <details><summary>IT testlarida Speaking bormi?</summary><p>Yo‘q. AI Speaking faqat ingliz tili uchun.</p></details>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div>
+      <h2>Natijangizni muhokama qilamizmi?</h2>
+      <p>Sazu Academy ma’muriyatiga murojaat qiling va bepul maslahat oling.</p>
+    </div>
+    <div class="contact-list">
+      <span>Telefon: <b>+998 __ ___ __ __</b></span>
+      <span>Telegram: <b>@sazu_academy</b></span>
+      <a href="https://yandex.uz/maps/org/sazu_academy/237930349825/" target="_blank" rel="noopener" class="main-btn light">Xaritada ochish ↗</a>
+    </div>
+  </section>
+</main>
+
+<section class="quiz hidden" id="quiz">
+  <div class="quiz-heading"><div><span class="eyebrow" id="quizTrack">ENGLISH</span><h2 id="quizTitle"></h2></div><div class="question-number"><b id="questionNumber">01</b><span id="qTotal">/ 20</span></div></div>
+  <div class="progress"><div id="progressBar"></div></div>
+  <div class="quiz-meta"><span id="questionCategory"></span><span id="progressText"></span></div>
+  <div class="question-card"><small id="questionLabel"></small><h3 id="questionText"></h3><div id="answers" class="answers"></div></div>
+  <div class="quiz-buttons"><button class="secondary-btn" id="previousBtn"></button><button class="main-btn" id="nextBtn"></button><button class="main-btn hidden" id="finishBtn"></button></div>
+</section>
+
+<section class="speak hidden" id="speak">
+  <div class="quiz-heading"><div><span class="eyebrow">AI SPEAKING</span><h2 id="spLevel">Speaking</h2></div><button class="secondary-btn" id="spNew">Boshqa mavzu</button></div>
+  <div class="question-card">
+    <small id="spPart"></small>
+    <h3 id="spTopic"></h3>
+    <p class="hint" id="spHint"></p>
+    <div class="mic-row">
+      <button class="mic" id="micBtn" aria-label="Yozishni boshlash"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      <div><b id="micState">Mikrofonni bosing va inglizcha gapiring</b><span id="timer">00:00</span></div>
+    </div>
+    <textarea id="spTranscript" rows="6" placeholder="Gapirganingiz shu yerda matn bo‘lib chiqadi. Mikrofon ishlamasa, javobingizni inglizcha yozing."></textarea>
+  </div>
+  <div class="quiz-buttons"><button class="secondary-btn" id="spBack">← Orqaga</button><button class="main-btn" id="spCheck">AI bilan tekshirish</button></div>
+</section>
+
+<section class="results hidden" id="results">
+  <div class="section-title"><span class="eyebrow">Natija</span><h2>Natijangiz tayyor</h2><p id="resName"></p></div>
+  <div class="result-grid">
+    <div class="score-card">
+      <div class="score-circle" id="scoreCircle"><div><strong id="scorePercent">0%</strong><small>UMUMIY BALL</small></div></div>
+      <h3 id="levelResult"></h3><p id="levelDescription"></p>
+    </div>
+    <div class="analysis-card">
+      <div class="result-stats"><div><b id="correctCount">0</b><small>To‘g‘ri</small></div><div><b id="wrongCount">0</b><small>Xato</small></div><div><b id="emptyCount">0</b><small>Javobsiz</small></div></div>
+      <h3>Mavzular bo‘yicha tahlil</h3><div id="topicAnalysis"></div>
+      <p class="note">Bu natija yo‘naltiruvchi baho bo‘lib, rasmiy sertifikat hisoblanmaydi.</p>
+      <div class="cta"><button class="main-btn" id="retryBtn">Yana test ishlash</button><button class="ghost-btn" id="toSpeak">AI Speaking sinab ko‘rish</button></div>
+    </div>
+  </div>
+  <div class="review-card"><h3>Javoblar tahlili</h3><div id="answerReview"></div></div>
+</section>
+
+<section class="results hidden" id="spRes">
+  <div class="section-title"><span class="eyebrow">AI Speaking natijasi</span><h2>Speaking tahlili</h2><p id="spSource"></p></div>
+  <div class="result-grid">
+    <div class="score-card"><div class="score-circle" id="spCircle"><div><strong id="spBand">0</strong><small>TAXMINIY BAND</small></div></div><h3 id="spLvl"></h3><p id="spWords"></p></div>
+    <div class="analysis-card"><h3>Mezonlar bo‘yicha</h3><div id="spCriteria"></div><h3 class="mt">Tavsiyalar</h3><ul class="ticks" id="spTips"></ul>
+      <p class="note">Bu taxminiy AI tahlil bo‘lib, rasmiy IELTS bahosi emas.</p>
+      <div class="cta"><button class="main-btn" id="spAgain">Yana urinish</button><button class="ghost-btn" id="spHome">Bosh sahifa</button></div></div>
+  </div>
+</section>
+
+<footer>
+  <span>© <span id="year"></span> SAZU ACADEMY</span>
+  <span>Learn today. Lead tomorrow.</span>
+</footer>
+<script src="./js/main.js"></script>
+</body>
+</html>
